@@ -57,3 +57,18 @@ test('css with attribute',async({page})=>{
     await expect(page.locator("h2[class='product-title'] a")).toHaveText("Health Book");
  
 })  
+
+test('css with class and attribute',async({page})=>{
+     await page.goto('https://demowebshop.tricentis.com/');
+
+//2. tag with 
+// single attribute : [name="q"]
+//multiple attributes : //[name="q"] [value="Search store"]
+
+     
+    const searchbox = page.locator('.search-box-text[name="q"]')
+    searchbox.fill("Health Book");
+    await page.locator('[value="Search"]').click();
+    await expect(page.locator("h2[class='product-title'] a")).toHaveText("Health Book");
+ 
+})  
