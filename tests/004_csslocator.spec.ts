@@ -19,7 +19,7 @@ import {test,expect} from '@playwright/test';
 test('css with id',async({page})=>{
      await page.goto('https://demowebshop.tricentis.com/');
 
-//tag with id or id 
+//1. tag with id or id 
     //const searchbox_with_id = page.locator("input#small-searchterms")  
     const searchbox_with_id = page.locator("#small-searchterms")
     searchbox_with_id.fill("Health Book");
@@ -45,7 +45,7 @@ test('css with class',async({page})=>{
 test('css with attribute',async({page})=>{
      await page.goto('https://demowebshop.tricentis.com/');
 
-//2. tag with attribute
+//3. tag with attribute
 // single attribute : [name="q"]
 //multiple attributes : //[name="q"] [value="Search store"]
 
@@ -61,7 +61,7 @@ test('css with attribute',async({page})=>{
 test('css with class and attribute',async({page})=>{
      await page.goto('https://demowebshop.tricentis.com/');
 
-//2. tag with 
+//4. tag with class and attribute
 // single attribute : [name="q"]
 //multiple attributes : //[name="q"] [value="Search store"]
 
