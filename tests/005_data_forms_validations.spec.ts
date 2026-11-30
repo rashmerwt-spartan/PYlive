@@ -49,8 +49,8 @@ test('2. Input Fields Validation', async ({ page }) => {
 
 //address field should be visible and accept multi-line text
     await expect(addressField).toBeVisible();
-    await addressField.fill("1109 main market\nNew Delhi, India 110001");
-    await expect(addressField).toHaveValue("1109 main market\nNew Delhi, India 110001");
+    await addressField.fill("1109 main market\n New Delhi, India 110001");
+    await expect(addressField).toHaveValue("1109 main market\n New Delhi, India 110001");
     
 })
 //3. Radio Button validation of options - Male, Female 
